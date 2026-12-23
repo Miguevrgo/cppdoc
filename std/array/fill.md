@@ -9,7 +9,7 @@ Fills the array with the value provided.
 ## Usage
 
 ```cpp
-void fill( const T& value );
+void fill(const T& value);
 ```
 
 Assigns `value` to all the elements in the array.
@@ -24,8 +24,8 @@ Linear with the size of the array.
 #include <array>
 #include <cassert>
 
-std::array<char, 6> char_vec;
-char_vec.fill({'a', 'b'});
+std::array<char, 3> char_vec;
+char_vec.fill('a');
 
-assert((char_vec == {'a', 'b', 'a', 'b', 'a', 'b'}));
+assert((char_vec == std::array{'a', 'a', 'a'}));
 ```

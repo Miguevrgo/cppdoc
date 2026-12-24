@@ -27,6 +27,7 @@ O(1)
 ```cpp
 #include <bitset>
 #include <cassert>
+#include <stdexcept>
 
 std::bitset<8> b{"00000100"};
 
@@ -34,9 +35,8 @@ assert(b.test(2));
 assert(!b.test(0));
 
 try {
-    auto _ = b.test(10);
+    b.test(10);
     assert(false);
 } catch (const std::out_of_range&) {
-    assert(true);
 }
 ```
